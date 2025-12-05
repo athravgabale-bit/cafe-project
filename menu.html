@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        #container {
+            width: 100%;
+           
+        }
+
+        #navbar {
+            display: none;
+        }
+
+        #header {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            background-color: antiquewhite;
+            height: 100px;
+
+        }
+
+        #footer {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-evenly;
+            background-color: #404D3C;
+        }
+
+        #connect {
+            width: 100%;
+            background-color: #FBF2E8;
+            padding: 50px;
+        }
+
+        .connect1 {
+            text-align: center;
+            font-size: larger;
+        }
+
+        .connect1 p {
+            text-align: center;
+            line-height: 1.5;
+            font-size: 16px;
+        }
+
+        .child-every h1 {
+            text-align: center;
+            font-size: x-large;
+            padding: 40px;
+            font-weight: normal;
+        }
+
+        .Bakery h3 {
+            font-size: xx-large;
+            font-weight: normal;
+            margin-bottom: 15px;
+            margin-left: 15px;
+        }
+
+        .Bakery div h2 {
+            font-weight: normal;
+            margin-bottom: 10px;
+            margin-left: 15px;
+
+        }
+
+        .Bakery div p {
+            font-weight: normal;
+            margin-bottom: 10px;
+            margin-left: 15px;
+        }
+
+        .Breakfast {
+            margin-left: 15px;
+        }
+
+        .Breakfast h2 {
+            margin-top: 100px;
+            font-weight: normal;
+            margin-bottom: 20px;
+            ;
+
+        }
+
+        .Breakfast div h3 {
+            margin-bottom: 10px;
+            font-weight: normal;
+        }
+
+        .Breakfast div p {
+            margin-bottom: 30px;
+            font-weight: normal;
+        }
+
+        #footer {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-evenly;
+            background-color: #404D3C;
+            color: white;
+
+        }
+
+        .about {
+            width: 100%;
+            margin: 5px 20px;
+            line-height: 1.6;
+
+        }
+
+        .about button {
+            background-color: rgba(255, 255, 255, 0);
+            border: 2px solid white;
+            margin: px 20px;
+            padding: 10px 110px;
+            font-size: 20px;
+            color: white;
+        }
+
+        .about input {
+            background-color: rgba(255, 255, 255, 0);
+            border: 2px solid white;
+            margin: px 20px;
+            padding: 10px 50px;
+        }
+
+        .about p {
+            font-size: large;
+        }
+
+        #secured {
+            background-color: #FBF2E8;
+            color: black;
+            text-align: center;
+            padding: 20px 10px;
+            font-size: large;
+            font-family: serif;
+
+        }
+
+        @media only screen and (min-width:1200px) {
+            #menubar {
+                display: none;
+            }
+
+            #navbar {
+                display: block;
+            }
+
+            #navbar nav ul {
+                display: flex;
+                flex-wrap: wrap;
+            }
+
+            a {
+                text-decoration: none;
+                margin: 0px 20px;
+
+                color: black;
+
+
+            }
+            #Every{
+                display: flex;
+                text-align: center;
+            }
+            #Every p{
+                text-align: center;
+            }
+            
+
+            .about {
+                width: 30%;
+                margin: 5px 20px;
+                line-height: 1.6;
+                text-align: center;
+
+            }
+
+            #secured {
+                width: 100%;
+            }
+            
+
+        }
+    </style>
+</head>
+
+<body>
+    <section id="container">
+        <header>
+            <section id="header">
+                <div id="logo">
+                    <h1>47<sup>th</sup><sub>Cafe</sub></h1>
+                </div>
+                <div id="navbar">
+                    <nav>
+                        <ul type="none">
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="This_is_us.html">This Is Us</a></li>
+                            <li><a href="menu.html">Menu</a></li>
+                           
+                            <li><a href="contact_us.html">Contact Us</a></li>
+                        </ul>
+                    </nav>
+                </div>
+                <div id="menubar"><i class="fa-solid fa-list"></i></div>
+                <div id="login">
+                    <a href="login.html">login</a>
+                    <i class="fa-solid fa-cart-flatbed-suitcase"></i>
+
+                </div>
+            </section>
+        </header>
+        <main>
+            <section id="connect">
+                <div class="connect1">
+                    <h1>Our Menu</h1><br>
+                    <p>I'm a paragraph. Click here to add your own text and edit me.
+                        Let your users get to know you.</p>
+                </div>
+            </section>
+            <section id="Every">
+                    
+
+                <div class="child-every">
+                    <h1>All Day Every Day</h1>
+                    <div class="Bakery">
+                        <h3>Bakery</h3>
+                        <div class="my">
+                            <h2>Croissant (Plain/Chocolate)</h2>
+                            <p>I’m a dish description. Click “Edit Menu” to open the Restaurant Menu editor and change
+                                my text.<br>
+                                <font size="5">$6.00</font>
+                            </p>
+                        </div>
+                        <div class="my">
+                            <h2>Daily Muffin</h2>
+                            <p>I’m a dish description. Click “Edit Menu” to open the Restaurant Menu editor and change
+                                my text.<br>
+                                <font size="5">$6.00</font>
+                            </p>
+                        </div>
+                        <div class="my">
+                            <h2>Cheesecake</h2>
+                            <p>I’m a dish description. Click “Edit Menu” to open the Restaurant Menu editor and change
+                                my text.<br>
+                                <font size="5">$6.00</font>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="Breakfast">
+                    <h2>All-Day Breakfast</h2>
+                    <div>
+                        <h3>Granola & Greek Yogurt</h3>
+                        <p>I’m a dish description. Click “Edit Menu” to open the Restaurant Menu editor and change my
+                            text.<br><br>
+                            <font size="5">$12.00</font>
+                        </p>
+                    </div>
+                    <div>
+                        <h3>Chia Pudding</h3>
+                        <p>I’m a dish description. Click “Edit Menu” to open the Restaurant Menu editor and change my
+                            text. <font size="5"><br>$12.00</font>
+                        </p>
+                    </div>
+                    <div>
+                        <h3>Superfood Acai Bowl</h3>
+                        <p>I’m a dish description. Click “Edit Menu” to open the Restaurant Menu editor and change my
+                            text. <font size="5"><br>$12.00</font>
+                        </p>
+                    </div>
+                    
+                    <div>
+                        <h3>Eggs Benedict</h3>
+                        <p>I’m a dish description. Click “Edit Menu” to open the Restaurant Menu editor and change my
+                            text. <font size="5"><br>$12.00</font>
+                        </p>
+                    </div>
+                    
+                </div>
+            </section>
+
+        </main>
+        <footer>
+            <section id="footer">
+                <div class="about">
+                    <br><br>
+                    <h1>Newsletter</h1>
+                    <br>
+                    <p>Stay up to date with all the latest from 45th Cafe</p>
+                    <h3>Email*</h3>
+                    <input type="text">
+                    <br><br>
+                    <input type="checkbox">Yes,subscribe me to your newsletter*
+                    <br><br>
+                    <button>Join</button><br><br>
+                </div>
+                <div class="about">
+                    <br><br>
+                    <h1>Talk to Us</h1><br>
+                    <p>123-456-5890 </p><br>
+                    <p>info@mysite.com</p><br>
+
+                    <p>500 Terry Francine St.</p>
+                    <p>San Francisco, CA 94158</p><br><br>
+
+                </div>
+                <div class="about">
+                    <br><br>
+                    <h1>Instagram</h1><br>
+                    <h1>Facebook</h1><br>
+                    <h1>Twitter</h1><br><br>
+                </div>
+                <div id="secured">
+                    <p>© 2035 by 47th Cafe . Powered and secured by Wix</p>
+                </div>
+            </section>
+        </footer>
+    </section>
+</body>
+
+</html>

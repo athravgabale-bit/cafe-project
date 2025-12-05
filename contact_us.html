@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+       *{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+ }
+#container{
+    width: 100%;
+    
+}
+#navbar{
+    display: none;
+}
+#header{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    background-color: antiquewhite;
+    height: 100px;
+    
+ } 
+ #connect{
+    background-color:#FBF2E8;
+    text-align: center;
+    height: 200px;
+    width: 100%;
+ }
+ #connect{
+    width: 100%;
+    background-color:#FBF2E8 ;
+    padding: 50px;
+}
+.connect1{
+    text-align: center;
+    font-size: larger;
+}
+.connect1 p{
+    text-align: center;
+    line-height: 1.5;
+    font-size: 16px;
+}
+ .input{
+    line-height: 2;
+    margin-top: 30px;
+    margin-bottom: 40px;
+    font-weight: normal;
+    width: 100%;
+ }
+ .text{
+    margin-left: 10px;
+    
+ }
+ .text input{
+    min-height: 40px;
+    min-width: 95%;
+ }
+ .message{
+     margin-left: 10px;
+
+ }
+ .message input{
+     
+    min-height: 80px;
+    min-width: 95%;
+ }
+ .button button{
+     background-color: rgba(255, 255, 255, 0);
+    border: 1px solid rgb(35, 33, 33);
+    margin-left: 10px;
+    min-width: 92%;
+    padding: 10px 110px;
+    font-size: 20px;
+    color: rgb(254, 253, 253);
+    background-color: #404D3C;
+    font-weight: normal;
+ }
+ 
+ .input i{
+       font-size: 30px;
+       
+ }
+ .input h1{
+       font-size: 30px;
+       font-weight: normal;
+       
+ }
+#footer{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+     background-color: #404D3C;
+     color: white;
+     
+}
+.about{
+    width: 100%;
+    margin: 5px 20px;
+    line-height: 1.6;
+
+    }
+.about button  {
+    background-color: rgba(255, 255, 255, 0);
+    border: 2px solid white;
+    margin: px 20px;
+    padding: 10px 110px;
+    font-size: 20px;
+    color: white;
+}
+.about input{
+    background-color: rgba(255, 255, 255, 0);
+    border: 2px solid white;
+    margin: px 20px;
+    padding: 10px 50px;
+}
+.about p{
+    font-size: large;
+}
+#secured{
+background-color:#FBF2E8 ;
+color: black;
+text-align: center;
+padding: 20px 10px;
+font-size: large;
+font-family: serif;
+
+}
+#map{
+    width: 100%;
+}
+#map div{
+  width: 100%;
+}
+#map div iframe{
+    width: 100%;
+}
+@media only screen and (min-width:1200px){
+ #menubar{
+    display: none;
+ }
+
+ #navbar{
+    display: block;
+}
+#navbar nav ul{
+    display: flex;
+    flex-wrap: wrap;
+}
+a{
+    text-decoration: none;
+    margin: 0px 20px;
+    
+    color: black;
+    
+
+}
+.input{
+    width: 50%;
+   
+}
+
+.about{
+    width: 30%;
+    margin: 5px 20px;
+    line-height: 1.6;
+    text-align: center;
+
+    }
+    #secured{
+        width: 100%;
+    }
+}
+
+    </style>
+</head>
+<body>
+    <section id="container">
+    <header> 
+        <section id="header">
+        <div id="logo">
+            <h1>
+47
+
+th
+
+cafe</h1>
+        </div>
+       <div id="navbar">
+        <nav>
+            <ul type="none">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="This_is_us.html">This Is Us</a></li>
+                <li><a href="menu.html">Menu</a></li>
+               
+                <li><a href="contact_us.html">Contact Us</a></li>
+            </ul>
+        </nav>
+        </div>
+        <div id="menubar"><i class="fa-solid fa-list"></i></div>
+        <div id="login">
+            <a href="login.html">login</a>
+            <i class="fa-solid fa-cart-flatbed-suitcase"></i>
+
+        </div>
+        </section>
+    </header>
+    <main>
+        <section id="connect">
+            <div id="connect1">
+                <h1>Let's Connect</h1>
+                <p>I'm a paragraph. Click here to add your own text and edit me.
+Let your users get to know you.</p>
+            </div>
+        </section>
+        <section id="info" style="display: flex;flex-wrap:no-wrap;">
+            <form action="" style="width:50%;">
+                
+             <div class="input">
+                        <div class="text">
+                            <label for="fname">First name*</label><br>
+                    <input type="text" id="fname"><br>
+                        </div>
+                        <div class="text">
+                            <label for="lname">Last name*</label><br>
+                    <input type="text" id="lname">
+                        </div>
+                        <div class="text">
+                            <label for="email">Email*</label><br>
+                            <input type="email" id="email"><br>
+                        </div>
+                        <div class="message">
+                            <label for="Message">Message</label><br>
+                            <input type="Message" id="email" ><br>
+                        </div>
+                        <br>
+                        <div class="button">
+                            <button>send</button>
+                        </div>
+             </div>
+            </form>
+             <div class="input" style="display:grid; grid-template-columns:22% 22% 22% 22%; width:50%" >
+                <div>
+                    <i class="fa-solid fa-location-dot"></i>
+                    <h1>Address</h1>
+                    <p>500 Terry Francine <br>
+                    San Francisco, CA 94158</p><br><br>
+                </div>
+                <div>
+                    <i class="fa-solid fa-phone"></i>
+                    <h1>Phone</h1>
+                    <p>123-456-7890</p><br><br>
+                </div>
+                <div>
+                    <i class="fa-regular fa-envelope"></i>
+                    <h1>Email</h1>
+                    <p>info@mysite.com</p><br><br>
+                </div>
+                <div>
+                    <i class="fa-regular fa-thumbs-up"></i>
+                    <h1>Follow</h1>
+                    <i class="fa-brands fa-facebook-f"></i>
+                    <i class="fa-brands fa-twitter"></i>
+                    <i class="fa-brands fa-instagram"></i><br><br>
+                </div>
+             </div>
+        </section>
+        <section id="map">
+            <div>
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d121059.03447396989!2d73.86296739999999!3d18.524616450000003!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc2bf2e67461101%3A0x828d43bf9d9ee343!2sPune%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1764425643293!5m2!1sen!2sin" width="800" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+
+        </section>
+    </main>
+    <footer>
+          <section id="footer">
+        <div class="about">
+            <br><br><h1>Newsletter</h1>
+            <br>
+            <p>Stay up to date with all the latest from 47th Cafe</p>
+            <h3>Email*</h3>
+            <input type="text">
+            <br><br>
+            <input type="checkbox">Yes,subscribe me to your newsletter*
+            <br><br>
+            <button>Join</button><br><br>
+        </div>
+        <div class="about">
+           <br><br> <h1>Talk to Us</h1><br>
+            <p>123-456-7890 </p><br>
+            <p>info@mysite.com</p><br>
+            
+            <p>500 Terry Francine St.</p>
+            <p>San Francisco, CA 94158</p><br><br>
+
+        </div>
+        <div class="about">
+           <br><br> <h1>Instagram</h1><br>
+            <h1>Facebook</h1><br>
+            <h1>Twitter</h1><br><br>
+        </div>
+        <div id="secured">
+            <p>© 2035 by 47th Cafe . Powered and secured by Wix</p>
+        </div>
+        </section>
+    </footer>
+</section>
+</body>
+</html>
